@@ -186,14 +186,14 @@ describe('feishu source', () => {
   it('adds each round to the day\'s Feishu call record, so quota use outlives the in-memory counter', () => {
     resetLarkCallStats()
     const h = host()
-    const at = new Date('2026-11-13T10:00:00+08:00')
+    const at = new Date(2026, 10, 13, 10, 0)
     expect(noteFeishuCalls(h, 3, {}, {}, at).today).toBe(3)
     expect(noteFeishuCalls(h, 4, {}, {}, at).today).toBe(7)
     const record = h.store.get<{ total: number; rounds: number }>('feishu-calls:2026-11-13')!
     expect(record.total).toBe(7)
     expect(record.rounds).toBe(2)
     // A new local day starts a new record rather than adding to yesterday's.
-    expect(noteFeishuCalls(h, 1, {}, {}, new Date('2026-11-14T00:30:00+08:00')).today).toBe(1)
+    expect(noteFeishuCalls(h, 1, {}, {}, new Date(2026, 10, 14, 0, 30)).today).toBe(1)
     expect(h.store.get<{ total: number }>('feishu-calls:2026-11-14')!.total).toBe(1)
     h.store.close()
   })
