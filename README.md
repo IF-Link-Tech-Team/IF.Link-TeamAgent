@@ -1,5 +1,7 @@
 # IF.Link Team Agent
 
+> **Archive notice (2026-11-30):** IF.Link's production Team Agent has migrated to [IF.Platform](https://github.com/IF-Link-Tech-Team/IF.Platform) and [IF.Loom v2](https://github.com/IF-Link-Tech-Team/IF.Loom). This DSH-based implementation is retained as a research prototype and migration reference, not as the active IF.Link production runtime. See the [migration and verification record](https://github.com/IF-Link-Tech-Team/AI-Native-Organization-Infra/blob/main/docs/06-implementation-and-verification.md).
+>
 > **Research prototype for reference only, not an official DeepSeek product.** This code grew out of our team's day-to-day development work, with much of the engineering done by coding agents. Treat it as research code, not production-ready software. It may still contain bugs, and its coding style and engineering practices may be inconsistent. Review and adapt it before using it in your own environment.
 >
 > We have adapted it for publication, so it is not identical to our internal version or the implementation described in *Exploring Super-agent Design: Towards a More Autonomous Agent System*. Some designs discussed in the article are directions for future development and are not implemented in this prototype.
